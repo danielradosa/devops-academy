@@ -7,7 +7,7 @@
 
 1. **Acknowledge + classify severity**
    - Confirm alert source (monitoring, customer reports, both).
-   - Mark as Sev-1/critical if full outage.
+   - Mark as critical if full outage.
    - Start incident channel/bridge and assign incident commander.
 
 2. **Stabilize communication immediately**
